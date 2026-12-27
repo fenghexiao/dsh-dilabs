@@ -1,0 +1,11 @@
+# dsh-dilabs — bundle patch.
+# Cookie is loaded from ~/.dilabs/cookie.txt when this value is left empty.
+- insert:
+    - id: dilabs
+      name: 'dsh-dilabs'
+      config:
+        cookie: ''
+        baseUrl: 'https://labs.wd.dilabs.cn'
+        # 0 = auto-select the account's active (toward, unexpired) training camps.
+        trainingCampId: 0
+        timeoutSec: 180

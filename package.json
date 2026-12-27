@@ -1,0 +1,49 @@
+{
+  "name": "dsh-dilabs",
+  "version": "0.6.0",
+  "type": "module",
+  "description": "DeepSeek Harness plugin for DiLabs/Dolphin course progress discovery, BYOK quiz answering, and feedback-driven Jupyter Notebook and terminal lab execution with honest reporting.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fenghexiao/dsh-dilabs.git"
+  },
+  "homepage": "https://github.com/fenghexiao/dsh-dilabs#readme",
+  "bugs": {
+    "url": "https://github.com/fenghexiao/dsh-dilabs/issues"
+  },
+  "author": "fenghexiao",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "worker.py",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --preserve-symlinks --preserve-symlinks-main tests/smoke.test.mjs && node --preserve-symlinks --preserve-symlinks-main tests/discovery.test.mjs && node --preserve-symlinks --preserve-symlinks-main tests/model.test.mjs && node --test tests/quiz.test.mjs && python worker.py --self-test"
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "dilabs", "dolphin", "quiz", "jupyter", "海豚实验室"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.0.0 <4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  }
+}
