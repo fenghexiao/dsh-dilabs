@@ -1,6 +1,6 @@
 # dsh-dilabs
 
-面向 DeepSeek Harness（DSH）的海豚人工智能与大数据实验室（Dolphin / DiLabs）插件。它把课程进度读取、选择题作答、Notebook 实验和命令行实验接进 DSH，用自己的模型（BYOK）和平台真实反馈完成操作。
+面向 **DeepSeek Harness（DSH）** 的插件，对接 **「海豚大数据及人工智能实验室平台」**（Dolphin / DiLabs，<https://labs.wd.dilabs.cn>）。它把课程进度读取、选择题作答、Notebook 实验和命令行实验接进 DSH，用你自己的模型（BYOK）和平台真实反馈完成操作。
 
 > 这不是“无条件刷满分”的脚本：模型答案不保证正确，平台不可用的实验不会被绕过，指导模式生成的报告也不会被冒充成真实实验通过记录。
 
